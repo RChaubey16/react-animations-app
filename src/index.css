@@ -76,5 +76,5 @@ button:focus-visible {
 }
 
 .hover-text {
-  @apply font-permanent-marker text-5xl text-white/80;
+  @apply font-permanent-marker text-5xl text-white/80 hover:text-white/60;
 }
